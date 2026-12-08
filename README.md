@@ -111,7 +111,7 @@ trivy image api-ping:1.0
 trivy image api-ping-prod:1.0
 
 ## Structure du projet
-myAPI_pingProjectTwo/   
+MyAPI_pingProjectTwo/   
 ├── src/  
 │   └── index.ts               # Point d'entrée de l'application  
 ├── count.c                    # Fichier source pour le bonus (0-10000)  
