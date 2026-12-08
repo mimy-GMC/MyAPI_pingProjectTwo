@@ -18,20 +18,20 @@ sur "/ping". Pour toutes les autres routes, une réponse vide avec un code 404 e
 
 ## Fonctionnalités Docker
 - Deux versions d'images Docker :
- - Version single-stage optimisée
- - Version multi-stage pour la production
+  - Version single-stage optimisée
+  - Version multi-stage pour la production
 - Configuration avec utilisateur non-root pour la sécurité
 - Image bonus ultra-légère (<500B)
 
 ## Installation
-1. Clonez ce dépôt
-git clone https://github.com/mimy-gmc/myAPI_pingProjectTwo.git
-cd wik-dps-tpO2
+1. Clonez ce dépôt :  
+git clone https://github.com/mimy-gmc/myAPI_pingProjectTwo.git  
+cd myAPI_pingProjectTwo
 
  2. Installez les dépendances (TypeScript, express, node, npm, nodemon, dotenv) :
- npm install
+ npm install  
  ou
- yarn install
+ yarn install  
 
 ## Configuration
 
@@ -43,14 +43,14 @@ PING_LISTEN_PORT=3000
 
 ## Développement
 
-1. Pour démarrer le serveur :
-- en mode développement avec redémarrage automatique :
+1. Pour démarrer le serveur :  
+- en mode développement avec redémarrage automatique :  
 npm run dev, yarn dev
 
-- en mode Built (en local) : 
+- en mode Built (en local) :   
 npm start, npx tsc
 
-2. Construction de l'image Docker:
+2. Construction de l'image Docker:  
 - Build de l'image single-stage :
 docker build -t api-ping:1.0 .
 
